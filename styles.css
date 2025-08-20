@@ -1,0 +1,177 @@
+/* Boas práticas para tipografia e texto [cite: 3] */
+body {
+    font-family: Arial, sans-serif; /* Usar fontes sem serifa [cite: 6] */
+    background-color: #f0f0f0; /* Cores frias para o background [cite: 13] */
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.page-title {
+    font-size: 24px; /* Fontes acima de 12px [cite: 10] */
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 18px; /* Fontes sem serifa com 18px são recomendadas [cite: 6] */
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Layout e estrutura de conteúdo  */
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Formulários e inputs [cite: 45] */
+.input-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-label {
+    font-size: 18px; /* Tamanho da fonte legível [cite: 6] */
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.text-input {
+    width: 100%;
+    padding: 12px; /* Aumentar o tamanho da caixa de texto  */
+    font-size: 16px; /* Fontes sem muitos detalhes com 16px [cite: 5] */
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    max-width: 730px;
+    min-width: 730px;
+    max-height: 175px;
+    
+}
+
+.text-input::placeholder {
+    color: #333; /* Cor do placeholder para contraste */
+   font-family: Arial, sans-serif;
+}
+
+.text-input:focus {
+    border-color: #007BFF;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+
+
+/* Estilos para o índice de navegação */
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px 0;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    background-color: #fff;
+    border-top: 1px solid #ccc;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 30px; /* Aumenta a distância entre os itens */
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #007BFF; /* Cores visíveis para links  */
+    font-size: 18px; /* Tamanho de fonte maior para facilidade de leitura [cite: 6, 10] */
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.nav-link:hover {
+    background-color: #f0f0f0;
+}
+
+/* ... (código CSS anterior) ... */
+
+/* Estilos para os botões */
+/* ... (código CSS anterior) ... */
+
+/* Estilos para os botões */
+.button-group {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    gap: 15px;
+}
+
+.action-button {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    min-width: 150px;
+}
+
+.send-button {
+    background-color: #007BFF; /* Tom de azul para o botão de envio */
+    color: white; /* Cor da fonte em branco para contraste */
+}
+
+.send-button:hover {
+    background-color: #0056b3;
+}
+
+.clear-button {
+    background-color: #dc3545; /* Tom de vermelho para o botão de apagar */
+    color: white; /* Cor da fonte em branco para contraste */
+}
+
+.clear-button:hover {
+    background-color: #c82333;
+}
+
+/* ... (código CSS anterior) ... */
+
+/* Container para o campo de texto e o botão de voz */
+.input-and-voice {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Estilos para o botão de voz */
+.voice-button {
+    background-color: #4CAF50; /* Cor para destacar a função de voz */
+    color: white;
+    border: none;
+    border-radius: 50%; /* Botão redondo */
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.voice-button:hover {
+    background-color: #45a049;
+}
