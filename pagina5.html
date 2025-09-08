@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Título da Página</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+</head>
+<body>
+    <header>
+        <h1 class="page-title">Teste 1</h1>
+    </header>
+
+    <main>
+        <section class="content-section">
+            <p class="description">
+                Navegando em seu Facebook, você se depara com uma notícia muito chamativa. 
+                Qual é a sua primeira atitude?
+            </p>
+            <p>
+                [colocar imagem noticia]
+            </p>
+            <label for="text-input" class="input-label">Clique na resposta:</label>
+            <div class="quiz-container">
+    
+                <ul class="options-list">
+                    <li>
+                        <button class="option-button">A) Compartilhar com todos os amigos.</button>
+                    </li>
+                    <li>
+                        <button class="option-button">B) Ler o título e acreditar na informação.</button>
+                    </li>
+                    <li>
+                        <button class="option-button">C) Verificar a fonte e buscar por outras notícias sobre o mesmo assunto.</button>
+                    </li>
+                    <li>
+                        <button class="option-button">D) Acreditar no que as pessoas disseram nos comentários.</button>
+                    </li>
+                </ul>
+            </div>
+            
+        </section>
+    </main>
+
+    <nav class="footer-nav">
+        <ul class="nav-list">
+            <li><a href="pagina4.html" class="nav-link">PÁGINA ANTERIOR</a></li>
+            <li><a href="pagina6.html" class="nav-link">PRÓXIMA PÁGINA</a></li>
+        </ul>
+    </nav>
+
+    <script>
+        const textInput = document.getElementById('text-input');
+        const clearButton = document.getElementById('clear-button');
+        const sendButton = document.getElementById('send-button');
+        const voiceButton = document.getElementById('voice-button');
+
+        // Botão para apagar texto com confirmação
+        if (clearButton) {
+            clearButton.addEventListener('click', () => {
+                const confirmation = confirm("Tem certeza que deseja apagar todo o texto? Esta ação não pode ser desfeita.");
+                if (confirmation) {
+                    if (textInput) {
+                        textInput.value = '';
+                        alert("O texto foi apagado.");
+                    }
+                }
+            });
+        }
+        
+        // Botão para enviar resposta com feedback
+        if (sendButton) {
+            sendButton.addEventListener('click', () => {
+                alert('Resposta enviada com sucesso!');
+            });
+        }
+
+        if (voiceButton) {
+            voiceButton.addEventListener('click', () => {
+                alert('Ativando a entrada de voz...');
+            });
+        }
+    </script>
+</body>
+</html>

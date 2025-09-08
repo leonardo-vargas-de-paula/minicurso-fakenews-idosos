@@ -1,33 +1,47 @@
-/* Boas práticas para tipografia e texto [cite: 3] */
 body {
-    font-family: Arial, sans-serif; /* Usar fontes sem serifa [cite: 6] */
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
     background-color: #f0f0f0; /* Cores frias para o background [cite: 13] */
-    color: #333;
     margin: 0;
-    padding: 20px;
+    padding: 0;
+    min-height: 100vh; /* Ocupa a altura total da viewport */
+}
+
+
+html {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 .page-title {
-    font-size: 24px; /* Fontes acima de 12px [cite: 10] */
+    font-size: 24px;
+    /* Fontes acima de 12px [cite: 10] */
     font-weight: bold;
     text-align: center;
-    margin-bottom: 20px;
+    margin-bottom: 50px;
 }
 
 .description {
-    font-size: 18px; /* Fontes sem serifa com 18px são recomendadas [cite: 6] */
+    font-size: 18px;
+    /* Fontes sem serifa com 18px são recomendadas [cite: 6] */
     line-height: 1.6;
     margin-bottom: 30px;
 }
 
 /* Layout e estrutura de conteúdo  */
 main {
+     /* Permite que o conteúdo principal cresça e ocupe o espaço restante */
     max-width: 800px;
     margin: 0 auto;
     padding: 20px;
     background-color: #fff;
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    /* Adiciona padding na parte inferior para evitar que o conteúdo fique atrás do nav */
+    padding-bottom: 80px; /* Ajuste este valor conforme a altura do seu nav */
 }
 
 /* Formulários e inputs [cite: 45] */
@@ -37,27 +51,31 @@ main {
 }
 
 .input-label {
-    font-size: 18px; /* Tamanho da fonte legível [cite: 6] */
+    font-size: 18px;
+    /* Tamanho da fonte legível [cite: 6] */
     margin-bottom: 8px;
     color: #555;
 }
 
 .text-input {
     width: 100%;
-    padding: 12px; /* Aumentar o tamanho da caixa de texto  */
-    font-size: 16px; /* Fontes sem muitos detalhes com 16px [cite: 5] */
+    padding: 12px;
+    /* Aumentar o tamanho da caixa de texto  */
+    font-size: 16px;
+    /* Fontes sem muitos detalhes com 16px [cite: 5] */
     border: 2px solid #ccc;
     border-radius: 6px;
     box-sizing: border-box;
     max-width: 730px;
     min-width: 730px;
     max-height: 175px;
-    
+
 }
 
 .text-input::placeholder {
-    color: #333; /* Cor do placeholder para contraste */
-   font-family: Arial, sans-serif;
+    color: #333;
+    /* Cor do placeholder para contraste */
+    font-family: Arial, sans-serif;
 }
 
 .text-input:focus {
@@ -73,14 +91,11 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 100%;
     padding: 20px 0;
-    position: fixed;
-    bottom: 0;
-    left: 0;
     background-color: #fff;
     border-top: 1px solid #ccc;
     box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    margin-top: auto; /* Empurra o nav para o final do contêiner flex */
 }
 
 .nav-list {
@@ -88,13 +103,16 @@ main {
     padding: 0;
     margin: 0;
     display: flex;
-    gap: 30px; /* Aumenta a distância entre os itens */
+    gap: 30px;
+    /* Aumenta a distância entre os itens */
 }
 
 .nav-link {
     text-decoration: none;
-    color: #007BFF; /* Cores visíveis para links  */
-    font-size: 18px; /* Tamanho de fonte maior para facilidade de leitura [cite: 6, 10] */
+    color: #007BFF;
+    /* Cores visíveis para links  */
+    font-size: 18px;
+    /* Tamanho de fonte maior para facilidade de leitura [cite: 6, 10] */
     font-weight: bold;
     padding: 10px 20px;
     border-radius: 5px;
@@ -130,8 +148,10 @@ main {
 }
 
 .send-button {
-    background-color: #007BFF; /* Tom de azul para o botão de envio */
-    color: white; /* Cor da fonte em branco para contraste */
+    background-color: #007BFF;
+    /* Tom de azul para o botão de envio */
+    color: white;
+    /* Cor da fonte em branco para contraste */
 }
 
 .send-button:hover {
@@ -139,8 +159,10 @@ main {
 }
 
 .clear-button {
-    background-color: #dc3545; /* Tom de vermelho para o botão de apagar */
-    color: white; /* Cor da fonte em branco para contraste */
+    background-color: #dc3545;
+    /* Tom de vermelho para o botão de apagar */
+    color: white;
+    /* Cor da fonte em branco para contraste */
 }
 
 .clear-button:hover {
@@ -158,10 +180,12 @@ main {
 
 /* Estilos para o botão de voz */
 .voice-button {
-    background-color: #4CAF50; /* Cor para destacar a função de voz */
+    background-color: #4CAF50;
+    /* Cor para destacar a função de voz */
     color: white;
     border: none;
-    border-radius: 50%; /* Botão redondo */
+    border-radius: 50%;
+    /* Botão redondo */
     width: 50px;
     height: 50px;
     font-size: 20px;
@@ -169,9 +193,55 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
 }
 
 .voice-button:hover {
     background-color: #45a049;
+}
+
+/* ... (código CSS anterior) ... */
+
+/* Estilos para o questionário */
+.quiz-container {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.question-text {
+    font-size: 20px;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.options-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espaçamento entre as alternativas */
+}
+
+.option-button {
+    width: 100%;
+    text-align: left;
+    padding: 15px 20px;
+    font-size: 18px; /* Fonte com 18px */
+    font-family: Arial, sans-serif;
+    background-color: #e0e0e0;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.option-button:hover {
+    background-color: #d0d0d0;
+    border-color: #a0a0a0;
 }

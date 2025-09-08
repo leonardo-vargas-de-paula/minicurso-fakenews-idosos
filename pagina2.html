@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Título da Página</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+</head>
+
+<body>
+    <header>
+        <h1 class="page-title">Significado de Fake News</h1>
+    </header>
+
+    <main>
+        <section class="content-section">
+            <p class="description">
+                Fake News é o termo em inglês que significa "notícias falsas". Essa prática se tornou muito comum após
+                as eleições de 2016, nos Estados Unidos, e desde então tem se espalhado por todo o mundo, especialmente
+                nas redes sociais.
+            </p>
+            <p class="description">
+                As Fake News são feitas com o propósito de enganar as pessoas e espalhar desinformação de forma proposital
+                para manipular a opinião pública. Por conta disso, é fundamental conhecer as estratégias utilizadas na
+                criação e disseminação dessas notícias falsas, e como desenvolver habilidades de pensamento crítico
+                para identificá-las.
+            </p>
+        </section>
+    </main>
+
+    <nav class="footer-nav">
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">PÁGINA ANTERIOR</a></li>
+            <li><a href="pagina3.html" class="nav-link">PRÓXIMA PÁGINA</a></li>
+        </ul>
+    </nav>
+
+    <script>
+        const textInput = document.getElementById('text-input');
+        const clearButton = document.getElementById('clear-button');
+        const sendButton = document.getElementById('send-button');
+        const voiceButton = document.getElementById('voice-button');
+
+        // Botão para apagar texto com confirmação
+        clearButton.addEventListener('click', () => {
+            const confirmation = confirm("Tem certeza que deseja apagar todo o texto? Esta ação não pode ser desfeita.");
+            if (confirmation) {
+                textInput.value = '';
+                // Opcional: feedback de sucesso após a ação
+                alert("O texto foi apagado.");
+            }
+        });
+
+        // Botão para enviar resposta com feedback
+        sendButton.addEventListener('click', () => {
+            alert('Resposta enviada com sucesso!');
+        });
+
+        voiceButton.addEventListener('click', () => {
+            alert('Ativando a entrada de voz...');
+        });
+    </script>
+</body>
+
+</html>
